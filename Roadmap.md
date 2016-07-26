@@ -14,3 +14,5 @@ Bugfixes:
 * Work with RUS to determine whether (and where) any help text may be needed
 
 ## Longer Term
+
+#222 - clickthroughs
