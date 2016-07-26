@@ -1,1 +1,14 @@
-This is where the roadmap will live!
+## Current Release (m10_002) - Summer 2016
+
+Enhancements:
+
+* Did You Mean suggestions ([#148](https://github.com/gwu-libraries/obento/issues/148))
+* Improved indexing of special characters (e.g. C++, C#) ([#319](https://github.com/gwu-libraries/obento/issues/319))
+* Updated scope of articles "see all" link results to exclude results beyond WRLC ([#336](https://github.com/gwu-libraries/obento/issues/336))
+
+Bugfixes:
+
+## Next Release
+* Work with RUS to determine whether (and where) any help text may be needed
+
+## Longer Term
