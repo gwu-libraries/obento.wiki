@@ -15,4 +15,6 @@ Bugfixes:
 
 ## Longer Term
 
+## To prioritize
 #222 - clickthroughs
+#162 - database identifiers
