@@ -12,10 +12,11 @@ Bugfixes:
 
 ## Next Release
 * Work with RUS to determine whether (and where) any help text may be needed
+* Add automated testing
 
 ## Longer Term
 
 ## To prioritize
-#222 - clickthroughs
-#162 - database identifiers
+* #222 - clickthroughs
+* #162 - database identifiers
 #261 - journal info
