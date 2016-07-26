@@ -1,4 +1,4 @@
-For past releases, see the [Releases Tab](https://github.com/gwu-libraries/obento/releases)
+For past releases, see the [Releases Tab](https://github.com/gwu-libraries/obento/releases).
 
 ## Current Release (m10_002) - Summer 2016
 
