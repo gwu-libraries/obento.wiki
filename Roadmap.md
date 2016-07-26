@@ -18,3 +18,4 @@ Bugfixes:
 ## To prioritize
 #222 - clickthroughs
 #162 - database identifiers
+#261 - journal info
