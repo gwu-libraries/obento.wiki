@@ -9,6 +9,7 @@ Enhancements:
 * Updated scope of articles "see all" link results to exclude results beyond WRLC ([#336](https://github.com/gwu-libraries/obento/issues/336))
 * Improved Solr indexing of titles and descriptions containing special characters ([#319](https://github.com/gwu-libraries/obento/issues/319))
 * Added full launchpad result into JSON response when debug flag is set ([#375](https://github.com/gwu-libraries/obento/issues/375))
+* Show full stack trace in log/email ([#323](https://github.com/gwu-libraries/obento/issues/323))
 
 Bugfixes:
 
