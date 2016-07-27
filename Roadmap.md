@@ -17,17 +17,20 @@ Bugfixes:
 * Repaired Database and Journals results "more" and "less" links ([#386](https://github.com/gwu-libraries/obento/issues/386))
 * Eliminated back end warning when no query parameter is present Repaired Database and Journals results "more" and "less" links ([#370](https://github.com/gwu-libraries/obento/issues/370))
 
-## Next Release
-* Reduce clickthroughs to get to articles ([#389](https://github.com/gwu-libraries/obento/issues/389))
-* Add links for electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174))
+## Near Term
+* Reduce clickthroughs:
+ - Articles currently passing through 360link landing page ([#389](https://github.com/gwu-libraries/obento/issues/389))
+ - Electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174))
+* Add schema.org tags to results and configure /search-all as the gw libraries search interface in Google ([#387](https://github.com/gwu-libraries/obento/issues/387))
+* Work with RUS to determine whether (and where) any help text may be needed
 
 ## Longer Term
-* Work with RUS to determine whether (and where) any help text may be needed
 * Add automated testing
 * Integrate GW ScholarSpace content ([#338](https://github.com/gwu-libraries/obento/issues/338))
+* Consider integrating SPEC content
 
 
-## Need review
-* #222 - clickthroughs
+## Review to 
+* #222 - analytics on clickthroughs
 * #162 - database identifiers
-#261 - journal info
+* #261 - journal info
