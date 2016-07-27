@@ -11,6 +11,7 @@ Enhancements:
 * Added full launchpad result into JSON response when debug flag is set ([#375](https://github.com/gwu-libraries/obento/issues/375))
 * Show full stack trace in log/email ([#323](https://github.com/gwu-libraries/obento/issues/323))
 * Enhance security with SSL ([#230](https://github.com/gwu-libraries/obento/issues/230))
+* Record whether search was from on or off campus ([#296](https://github.com/gwu-libraries/obento/issues/296))
 
 Bugfixes:
 
@@ -24,7 +25,6 @@ Bugfixes:
  - Electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174)) - [Launchpad #1158](https://github.com/gwu-libraries/launchpad/issues/1158) is a predecessor
 * Add schema.org tags to results and configure /search-all as the gw libraries search interface in Google ([#387](https://github.com/gwu-libraries/obento/issues/387))
 * Work with RUS to determine whether (and where) any help text may be needed
-* Investigate
 
 ## Longer Term
 * Add automated testing
