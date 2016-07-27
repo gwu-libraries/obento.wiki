@@ -23,11 +23,12 @@ Bugfixes:
 * Eliminated back end warning when no query parameter is present Repaired Database and Journals results "more" and "less" links ([#370](https://github.com/gwu-libraries/obento/issues/370))
 
 ## Near Term
-* Review /searches data and add Best Bets
 * Reduce clickthroughs:
  - Articles currently passing through 360link landing page ([#389](https://github.com/gwu-libraries/obento/issues/389))
  - Electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174)) - [Launchpad #1158](https://github.com/gwu-libraries/launchpad/issues/1158) is a predecessor
 * Add schema.org tags to results and configure /search-all as the gw libraries search interface in Google ([#387](https://github.com/gwu-libraries/obento/issues/387))
+* Begin research with Primo API sandbox ([#390](https://github.com/gwu-libraries/obento/issues/390))
+* Review /searches data and add Best Bets
 * Work with RUS to determine whether (and where) any help text may be needed
 
 ## Longer Term
