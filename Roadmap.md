@@ -29,6 +29,7 @@ Bugfixes:
 * Add schema.org tags to results and configure /search-all as the gw libraries search interface in Google ([#387](https://github.com/gwu-libraries/obento/issues/387))
 * Begin research with Primo API sandbox ([#390](https://github.com/gwu-libraries/obento/issues/390))
 * Review /searches data and add Best Bets
+* Replatform to Ubuntu 14 (and Apache 2.4) ([#392](https://github.com/gwu-libraries/obento/issues/392))
 * Work with RUS to determine whether (and where) any help text may be needed
 
 ## Longer Term
