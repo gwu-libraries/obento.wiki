@@ -23,6 +23,7 @@ Bugfixes:
 * Eliminated back end warning when no query parameter is present Repaired Database and Journals results "more" and "less" links ([#370](https://github.com/gwu-libraries/obento/issues/370))
 
 ## Near Term
+* Review /searches data and add Best Bets
 * Reduce clickthroughs:
  - Articles currently passing through 360link landing page ([#389](https://github.com/gwu-libraries/obento/issues/389))
  - Electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174)) - [Launchpad #1158](https://github.com/gwu-libraries/launchpad/issues/1158) is a predecessor
