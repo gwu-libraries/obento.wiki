@@ -14,6 +14,9 @@ Bugfixes:
 * Improved passing of special characters to Summon search UI ([#319](https://github.com/gwu-libraries/obento/issues/319))
 
 ## Next Release
+* Reduce clickthroughs to get to articles ([#389](https://github.com/gwu-libraries/obento/issues/389))
+* Add links for electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174))
+
 * Work with RUS to determine whether (and where) any help text may be needed
 * Add automated testing
 
