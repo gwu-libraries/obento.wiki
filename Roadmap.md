@@ -12,6 +12,7 @@ Enhancements:
 * Show full stack trace in log/email ([#323](https://github.com/gwu-libraries/obento/issues/323))
 * Enhance security with SSL ([#230](https://github.com/gwu-libraries/obento/issues/230))
 * Record whether search was from on or off campus ([#296](https://github.com/gwu-libraries/obento/issues/296))
+* Document available API request parameters ([#362](https://github.com/gwu-libraries/obento/issues/362))
 
 Bugfixes:
 
