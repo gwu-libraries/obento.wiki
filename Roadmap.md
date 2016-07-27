@@ -14,6 +14,7 @@ Enhancements:
 * Enhance security with SSL ([#230](https://github.com/gwu-libraries/obento/issues/230))
 * Record whether search was from on or off campus ([#296](https://github.com/gwu-libraries/obento/issues/296))
 * Document available API request parameters ([#362](https://github.com/gwu-libraries/obento/issues/362))
+* Update versions of Python libraries
 
 Bugfixes:
 
