@@ -17,12 +17,13 @@ Bugfixes:
 * Reduce clickthroughs to get to articles ([#389](https://github.com/gwu-libraries/obento/issues/389))
 * Add links for electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174))
 
+## Longer Term
 * Work with RUS to determine whether (and where) any help text may be needed
 * Add automated testing
+* Integrate GW ScholarSpace content ([#338](https://github.com/gwu-libraries/obento/issues/338))
 
-## Longer Term
 
-## To prioritize
+## Need review
 * #222 - clickthroughs
 * #162 - database identifiers
 #261 - journal info
