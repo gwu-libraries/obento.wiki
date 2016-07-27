@@ -17,6 +17,7 @@ Enhancements:
 
 Bugfixes:
 
+* Eliminate indexing of javascript code in library website results ([#368](https://github.com/gwu-libraries/obento/issues/368))
 * Improved passing of special characters to Summon search UI ([#319](https://github.com/gwu-libraries/obento/issues/319))
 * Repaired Database and Journals results "more" and "less" links ([#386](https://github.com/gwu-libraries/obento/issues/386))
 * Eliminated back end warning when no query parameter is present Repaired Database and Journals results "more" and "less" links ([#370](https://github.com/gwu-libraries/obento/issues/370))
