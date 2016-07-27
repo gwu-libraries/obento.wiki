@@ -20,7 +20,7 @@ Bugfixes:
 ## Near Term
 * Reduce clickthroughs:
  - Articles currently passing through 360link landing page ([#389](https://github.com/gwu-libraries/obento/issues/389))
- - Electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174))
+ - Electronic resources in catalog results ([#174](https://github.com/gwu-libraries/obento/issues/174)) - [Launchpad #1158](https://github.com/gwu-libraries/launchpad/issues/1158) is a predecessor
 * Add schema.org tags to results and configure /search-all as the gw libraries search interface in Google ([#387](https://github.com/gwu-libraries/obento/issues/387))
 * Work with RUS to determine whether (and where) any help text may be needed
 
